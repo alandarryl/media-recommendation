@@ -739,6 +739,26 @@
    "title": "Gorogoa",
    "year": 2017,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Analogue: A Hate Story",
+   "year": 2012,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Sweet Fuse: At Your Side",
+   "year": 2012,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Celeste 64: Fragments of the Mountain",
+   "year": 2024,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Child of Light",
+   "year": 2014,
+   "date": "2026-12-11"
   }
  ],
  "films": [
@@ -1626,6 +1646,41 @@
    "title": "Belladonna of Sadness",
    "year": 1973,
    "date": "2026-12-10"
+  },
+  {
+   "title": "The Conversation",
+   "year": 1974,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Les Amants du Pont-Neuf",
+   "year": 1991,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Killing of a Sacred Deer",
+   "year": 2017,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Little Forest",
+   "year": 2018,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Seven",
+   "year": 1995,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Mind Game",
+   "year": 2004,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Celebration",
+   "year": 1998,
+   "date": "2026-12-11"
   }
  ],
  "manga": [
@@ -2513,6 +2568,41 @@
    "title": "Choujin X",
    "year": 2021,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Ubel Blatt",
+   "year": 2004,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Basara",
+   "year": 1990,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Le Sommet des Dieux (version manga)",
+   "year": 2000,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Mushishi",
+   "year": 1999,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Diary of a Young Girl: Anne Frank (Manga version)",
+   "year": 2010,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Ciborum no Kuni",
+   "year": 2012,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Takemitsu Zamurai",
+   "year": 2006,
+   "date": "2026-12-11"
   }
  ],
  "anime": [
@@ -3365,6 +3455,11 @@
    "title": "Night on the Galactic Railroad",
    "year": 1985,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Rec",
+   "year": 2006,
+   "date": "2026-12-11"
   }
  ],
  "livres": [
@@ -4242,6 +4337,51 @@
    "title": "Le Poisson-scorpion",
    "year": 1982,
    "date": "2026-12-10"
+  },
+  {
+   "title": "La Septième Mort",
+   "year": 2012,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Lignes de vie",
+   "year": 2017,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "L'Art de la tranquillité",
+   "year": 2013,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Le Voyage d'hiver",
+   "year": 1993,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Le Dernier Jardin",
+   "year": 2011,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Le Parfum des feuilles de thé",
+   "year": 2017,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "La Peste",
+   "year": 1947,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "House of Leaves",
+   "year": 2000,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Vingt-quatre heures de la vie d'une femme",
+   "year": 1927,
+   "date": "2026-12-11"
   }
  ],
  "kdrama": [
@@ -4974,6 +5114,31 @@
    "title": "Yonder",
    "year": 2022,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Shadow Detective",
+   "year": 2022,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Dal-ja's Spring",
+   "year": 2007,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Doctor John",
+   "year": 2019,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Twinkling Watermelon",
+   "year": 2023,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Gogh, The Starry Night",
+   "year": 2016,
+   "date": "2026-12-11"
   }
  ],
  "series": [
@@ -5816,6 +5981,46 @@
    "title": "Riget Exodus",
    "year": 2022,
    "date": "2026-12-10"
+  },
+  {
+   "title": "The Outsider",
+   "year": 2020,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "It's a Sin (1990)",
+   "year": 1990,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Wayans Bros.",
+   "year": 1995,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Criminal: UK",
+   "year": 2019,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Gavin & Stacey",
+   "year": 2007,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Vicar of Dibley",
+   "year": 1994,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Office (UK)",
+   "year": 2001,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Documentary Now! (2015)",
+   "year": 2015,
+   "date": "2026-12-11"
   }
  ]
 }
