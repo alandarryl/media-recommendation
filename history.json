@@ -2051,6 +2051,11 @@
    "title": "Wild Tales",
    "year": 2014,
    "date": "2026-12-16"
+  },
+  {
+   "title": "L'Aurore",
+   "year": 1927,
+   "date": "2026-12-17"
   }
  ],
  "manga": [
@@ -3188,6 +3193,51 @@
    "title": "La Femme insecte",
    "year": 1963,
    "date": "2026-12-16"
+  },
+  {
+   "title": "Kyokou Suiri",
+   "year": 2015,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Honey",
+   "year": 2012,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kabi no Kuni",
+   "year": 2019,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Zone-00",
+   "year": 2007,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Solanin (version deluxe)",
+   "year": 2005,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Senryu Shoujo",
+   "year": 2016,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Haikyu!!",
+   "year": 2012,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Majo no Tabitabi",
+   "year": 2017,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "La Musique de Michel",
+   "year": 2012,
+   "date": "2026-12-17"
   }
  ],
  "anime": [
@@ -4240,6 +4290,26 @@
    "title": "Ousama Ranking",
    "year": 2021,
    "date": "2026-12-16"
+  },
+  {
+   "title": "Kyousougiga (TV)",
+   "year": 2013,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Amagami SS",
+   "year": 2010,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Hidamari Sketch",
+   "year": 2007,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Twilight of the Cockroaches",
+   "year": 1987,
+   "date": "2026-12-17"
   }
  ],
  "livres": [
@@ -5372,6 +5442,46 @@
    "title": "La Bibliothèque de Babel",
    "year": 1941,
    "date": "2026-12-16"
+  },
+  {
+   "title": "La Fille de minuit",
+   "year": 2011,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "La Princesse de Montpensier",
+   "year": 1662,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Petit traité de vie intérieure",
+   "year": 2011,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "L'Adversaire",
+   "year": 2000,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "La Vie en chantier",
+   "year": 2015,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Le Petit Chose",
+   "year": 1868,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "La Saga du Forsyte",
+   "year": 1906,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Le Monde est un village",
+   "year": 1950,
+   "date": "2026-12-17"
   }
  ],
  "kdrama": [
@@ -6279,6 +6389,41 @@
    "title": "Cheese in the Trap",
    "year": 2016,
    "date": "2026-12-16"
+  },
+  {
+   "title": "King of Pigs",
+   "year": 2022,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "My Lovely Sam Soon",
+   "year": 2005,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Awl",
+   "year": 2015,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Clean with Passion for Now",
+   "year": 2018,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Gourmet Diary",
+   "year": 2023,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "My Daughter Seo-young",
+   "year": 2012,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The Cravings",
+   "year": 2016,
+   "date": "2026-12-17"
   }
  ],
  "series": [
@@ -7311,6 +7456,11 @@
    "title": "Bluey",
    "year": 2018,
    "date": "2026-12-16"
+  },
+  {
+   "title": "The Chestnut Man",
+   "year": 2021,
+   "date": "2026-12-17"
   }
  ]
 }
