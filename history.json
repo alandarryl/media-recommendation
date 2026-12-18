@@ -939,6 +939,11 @@
    "title": "Tearaway",
    "year": 2013,
    "date": "2026-12-16"
+  },
+  {
+   "title": "Taisho x Alice",
+   "year": 2015,
+   "date": "2026-12-18"
   }
  ],
  "films": [
@@ -2056,6 +2061,46 @@
    "title": "L'Aurore",
    "year": 1927,
    "date": "2026-12-17"
+  },
+  {
+   "title": "Le Dossier 51",
+   "year": 1978,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La Fille sur le pont",
+   "year": 1999,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "L'École de la vie",
+   "year": 2017,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Le Sel de la Terre",
+   "year": 2014,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Une affaire de goût",
+   "year": 2000,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La Grande Vadrouille",
+   "year": 1966,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Beyond the Black Rainbow",
+   "year": 2010,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "L'Homme qui a planté des arbres",
+   "year": 1987,
+   "date": "2026-12-18"
   }
  ],
  "manga": [
@@ -3238,6 +3283,51 @@
    "title": "La Musique de Michel",
    "year": 2012,
    "date": "2026-12-17"
+  },
+  {
+   "title": "Bibliothèque des Mystères",
+   "year": 2011,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Taiyou no Ie",
+   "year": 2010,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Blue Giant Supreme",
+   "year": 2016,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Zinc blanc",
+   "year": 2004,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La Garçon et la Bête",
+   "year": 2015,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Père et Fils",
+   "year": 2014,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ghost in the Shell",
+   "year": 1989,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Neun",
+   "year": 2019,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Veil",
+   "year": 2019,
+   "date": "2026-12-18"
   }
  ],
  "anime": [
@@ -4310,6 +4400,26 @@
    "title": "Twilight of the Cockroaches",
    "year": 1987,
    "date": "2026-12-17"
+  },
+  {
+   "title": "Zaregoto: Kubikiri Cycle",
+   "year": 2016,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Taishou Yakyuu Musume",
+   "year": 2009,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Shouwa Genroku Rakugo Shinjuu",
+   "year": 2016,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Tanaka-kun wa Itsumo Kedaruge",
+   "year": 2016,
+   "date": "2026-12-18"
   }
  ],
  "livres": [
@@ -5482,6 +5592,51 @@
    "title": "Le Monde est un village",
    "year": 1950,
    "date": "2026-12-17"
+  },
+  {
+   "title": "La Vérité sur l'affaire D.",
+   "year": 2021,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La Rose et le Lys",
+   "year": 1982,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "L'Art de la guerre",
+   "year": -500,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Le Cabinet du docteur Caligari",
+   "year": 1920,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Le Dernier qui s'en va éteint la lumière",
+   "year": 2017,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Le Théorème du homard",
+   "year": 2022,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Le Seigneur des Anneaux",
+   "year": 1954,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La Vénus à la fourrure",
+   "year": 1870,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "La vie secrète des arbres",
+   "year": 2015,
+   "date": "2026-12-18"
   }
  ],
  "kdrama": [
@@ -7461,6 +7616,11 @@
    "title": "The Chestnut Man",
    "year": 2021,
    "date": "2026-12-17"
+  },
+  {
+   "title": "The Bridge (Bron/Broen)",
+   "year": 2011,
+   "date": "2026-12-18"
   }
  ]
 }
