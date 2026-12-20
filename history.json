@@ -989,6 +989,51 @@
    "title": "Katamari Damacy",
    "year": 2004,
    "date": "2026-12-19"
+  },
+  {
+   "title": "Unavowed",
+   "year": 2018,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Final Fantasy VIII",
+   "year": 1999,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Manifold Garden",
+   "year": 2019,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Observer",
+   "year": 2017,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Ori and the Blind Forest",
+   "year": 2015,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Ooblets",
+   "year": 2022,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Final Fantasy VII Remake",
+   "year": 2020,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Brigandine: The Legend of Runersia",
+   "year": 2020,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Mushroom 11",
+   "year": 2015,
+   "date": "2026-12-20"
   }
  ],
  "films": [
@@ -3423,6 +3468,36 @@
    "title": "Kujira no Kora wa Sajou ni Utau",
    "year": 2013,
    "date": "2026-12-19"
+  },
+  {
+   "title": "Tomodachi Game",
+   "year": 2013,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Orange",
+   "year": 2012,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "La Voie du tablier",
+   "year": 2018,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Blood on the Tracks",
+   "year": 2017,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Therapy Game",
+   "year": 2018,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Magical Girl Apocalypse",
+   "year": 2012,
+   "date": "2026-12-20"
   }
  ],
  "anime": [
@@ -4525,6 +4600,31 @@
    "title": "Naruto",
    "year": 2002,
    "date": "2026-12-19"
+  },
+  {
+   "title": "Kare Kano",
+   "year": 1998,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Aijin",
+   "year": 2007,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Mouryou no Hako",
+   "year": 2008,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Tamayura: Hitotose",
+   "year": 2011,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Koufuku Graffiti",
+   "year": 2015,
+   "date": "2026-12-20"
   }
  ],
  "livres": [
@@ -5787,6 +5887,31 @@
    "title": "Autoportrait à l'encre de Chine",
    "year": 1988,
    "date": "2026-12-19"
+  },
+  {
+   "title": "La Proie et l'Ombre",
+   "year": 2018,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Méditations",
+   "year": 170,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "La Sorcière",
+   "year": 1962,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "La Librairie de la place aux herbes",
+   "year": 2017,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Sapiens",
+   "year": 2011,
+   "date": "2026-12-20"
   }
  ],
  "kdrama": [
@@ -6734,6 +6859,11 @@
    "title": "Moonlight Drawn by Clouds",
    "year": 2016,
    "date": "2026-12-19"
+  },
+  {
+   "title": "Splash Splash Love",
+   "year": 2015,
+   "date": "2026-12-20"
   }
  ],
  "series": [
@@ -7781,6 +7911,41 @@
    "title": "Le Mystère Henri Pick",
    "year": 2019,
    "date": "2026-12-19"
+  },
+  {
+   "title": "Babylon Berlin",
+   "year": 2017,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Vida",
+   "year": 2018,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Monster",
+   "year": 2004,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "A Town Called Alice",
+   "year": 1981,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The Big Flower Fight",
+   "year": 2020,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The Office",
+   "year": 2001,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The Young Ones",
+   "year": 1982,
+   "date": "2026-12-20"
   }
  ]
 }
