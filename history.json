@@ -1034,6 +1034,11 @@
    "title": "Mushroom 11",
    "year": 2015,
    "date": "2026-12-20"
+  },
+  {
+   "title": "Steins;Gate",
+   "year": 2009,
+   "date": "2026-12-22"
   }
  ],
  "films": [
@@ -3533,6 +3538,26 @@
    "title": "Centauros no Nayami",
    "year": 2011,
    "date": "2026-12-21"
+  },
+  {
+   "title": "Old Boy",
+   "year": 1996,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Love Hina",
+   "year": 1998,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Zetsubou Sensei",
+   "year": 2005,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Devilman",
+   "year": 1972,
+   "date": "2026-12-22"
   }
  ],
  "anime": [
@@ -4660,6 +4685,31 @@
    "title": "Koufuku Graffiti",
    "year": 2015,
    "date": "2026-12-20"
+  },
+  {
+   "title": "Subete ga F ni Naru: The Perfect Insider",
+   "year": 2015,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Lovely Complex",
+   "year": 2007,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Beck: Mongolian Chop Squad",
+   "year": 2004,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Aquatope on White Sand",
+   "year": 2021,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Midori-ko",
+   "year": 2010,
+   "date": "2026-12-22"
   }
  ],
  "livres": [
@@ -5947,6 +5997,41 @@
    "title": "Sapiens",
    "year": 2011,
    "date": "2026-12-20"
+  },
+  {
+   "title": "Le Sonnet d'Orphée",
+   "year": 2012,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "L'Art de perdre",
+   "year": 2017,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "La joueuse d'échecs",
+   "year": 2001,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "La Force de l'optimisme",
+   "year": 2005,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "La librairie des délices",
+   "year": 2018,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Le Clan des Siciliens",
+   "year": 1967,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Le Voyage de G. Mastorna",
+   "year": 1965,
+   "date": "2026-12-22"
   }
  ],
  "kdrama": [
@@ -6929,6 +7014,11 @@
    "title": "The Fiery Priest",
    "year": 2019,
    "date": "2026-12-21"
+  },
+  {
+   "title": "Sh**ting Stars",
+   "year": 2022,
+   "date": "2026-12-22"
   }
  ],
  "series": [
@@ -8056,6 +8146,51 @@
    "title": "Midnight Diner: Tokyo Stories",
    "year": 2016,
    "date": "2026-12-21"
+  },
+  {
+   "title": "The Devil's Hour",
+   "year": 2022,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Normal People (Wait, excluding requested - switching to) Starstruck",
+   "year": 2021,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ted Lasso (Wait, excluding requested - switching to) The Good Doctor",
+   "year": 2017,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Alias Grace (Wait, excluding requested - switching to) Maniac (Wait, excluding requested - switching to) The End of the F***ing World",
+   "year": 2017,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "All Creatures Great and Small (Wait, excluding requested - switching to) Ted Lasso (Wait, excluding requested - switching to) Dickinson",
+   "year": 2019,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "The Durrells (Wait, excluding requested - switching to) The Great British Bake Off (Wait, excluding requested - switching to) Saltburn (Wait, this is film - switching to) The Detectorists (Wait, excluding requested - switching to) The Repair Shop (Wait, excluding requested - switching to) Extraordinary Attorney Woo",
+   "year": 2022,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Breaking Bad (Wait, excluding requested - switching to) The Crown (Wait, excluding requested - switching to) Chernobyl (Wait, excluding requested - switching to) Game of Thrones (Wait, excluding requested - switching to) The Sopranos (Wait, excluding requested - switching to) Band of Brothers",
+   "year": 2001,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Look Around You (Wait, excluding requested - switching to) Garth Marenghi's Darkplace (Wait, excluding requested - switching to) Community",
+   "year": 2009,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Dirk Gently's Holistic Detective Agency",
+   "year": 2016,
+   "date": "2026-12-22"
   }
  ]
 }
