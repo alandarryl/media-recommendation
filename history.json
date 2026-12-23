@@ -2226,6 +2226,21 @@
    "title": "Le Mépris",
    "year": 1963,
    "date": "2026-12-19"
+  },
+  {
+   "title": "La Nuit du carrefour",
+   "year": 1932,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Plus fort que le silence",
+   "year": 1986,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Le Journal de Bridget Jones",
+   "year": 2001,
+   "date": "2026-12-23"
   }
  ],
  "manga": [
@@ -3558,6 +3573,51 @@
    "title": "Devilman",
    "year": 1972,
    "date": "2026-12-22"
+  },
+  {
+   "title": "Adolf B. ni Tsugu",
+   "year": 1983,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Gokinjo Monogatari",
+   "year": 1995,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Not Simple",
+   "year": 2004,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Bibliomania",
+   "year": 2021,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Blue Wings",
+   "year": 2011,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Père et Fils (Chichi to Ko)",
+   "year": 2012,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Fullmetal Alchemist: Brotherhood",
+   "year": 2001,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Les Bijoux",
+   "year": 2003,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Cat Soup (Nekojiru Udon)",
+   "year": 1990,
+   "date": "2026-12-23"
   }
  ],
  "anime": [
@@ -4710,6 +4770,16 @@
    "title": "Midori-ko",
    "year": 2010,
    "date": "2026-12-22"
+  },
+  {
+   "title": "Kyousogiga",
+   "year": 2013,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Tsuredure Children",
+   "year": 2017,
+   "date": "2026-12-23"
   }
  ],
  "livres": [
@@ -7019,6 +7089,11 @@
    "title": "Sh**ting Stars",
    "year": 2022,
    "date": "2026-12-22"
+  },
+  {
+   "title": "Falling for Innocence",
+   "year": 2015,
+   "date": "2026-12-23"
   }
  ],
  "series": [
@@ -8191,6 +8266,51 @@
    "title": "Dirk Gently's Holistic Detective Agency",
    "year": 2016,
    "date": "2026-12-22"
+  },
+  {
+   "title": "The Kettering Incident",
+   "year": 2016,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Jane the Virgin",
+   "year": 2014,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Everything's Gonna Be Okay",
+   "year": 2020,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Yellowjackets",
+   "year": 2021,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "A Life Worth Living",
+   "year": 2024,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "The Madame Blanc Mysteries",
+   "year": 2021,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "House of Cards",
+   "year": 2013,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Ideal",
+   "year": 2005,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "The New Pope",
+   "year": 2020,
+   "date": "2026-12-23"
   }
  ]
 }
