@@ -1129,6 +1129,11 @@
    "title": "Miegakure",
    "year": 2025,
    "date": "2026-12-25"
+  },
+  {
+   "title": "Cinderella Phenomenon",
+   "year": 2017,
+   "date": "2026-12-26"
   }
  ],
  "films": [
@@ -2371,6 +2376,36 @@
    "title": "Le Festin nu",
    "year": 1991,
    "date": "2026-12-24"
+  },
+  {
+   "title": "Gothika",
+   "year": 2003,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Plus jamais jamais",
+   "year": 1989,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Demain",
+   "year": 2015,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Le Locataire chimérique",
+   "year": 1976,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Le Garçon qui dompta le vent",
+   "year": 2019,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Le Restaurant de l'amour retrouvé",
+   "year": 2010,
+   "date": "2026-12-26"
   }
  ],
  "manga": [
@@ -3823,6 +3858,31 @@
    "title": "La Fille de la plage",
    "year": 2009,
    "date": "2026-12-25"
+  },
+  {
+   "title": "Gannibal",
+   "year": 2018,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Plus tard, je travaillerai au paradis",
+   "year": 2012,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Le Journal de mon père (version grand format)",
+   "year": 1994,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Duds Hunt",
+   "year": 2002,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Shima Shima",
+   "year": 2008,
+   "date": "2026-12-26"
   }
  ],
  "anime": [
@@ -5010,6 +5070,11 @@
    "title": "Karas",
    "year": 2005,
    "date": "2026-12-25"
+  },
+  {
+   "title": "Paradise Kiss",
+   "year": 2005,
+   "date": "2026-12-26"
   }
  ],
  "livres": [
@@ -6382,6 +6447,11 @@
    "title": "Les Misérables",
    "year": 1862,
    "date": "2026-12-25"
+  },
+  {
+   "title": "L'art de l'essentiel",
+   "year": 2010,
+   "date": "2026-12-26"
   }
  ],
  "kdrama": [
@@ -7439,6 +7509,11 @@
    "title": "O'PENing: Shark: The Beginning",
    "year": 2021,
    "date": "2026-12-25"
+  },
+  {
+   "title": "Crash Course in Romance",
+   "year": 2023,
+   "date": "2026-12-26"
   }
  ],
  "series": [
@@ -8696,6 +8771,46 @@
    "title": "Red Dwarf",
    "year": 1988,
    "date": "2026-12-24"
+  },
+  {
+   "title": "Les Disparus de la Forêt-Noire",
+   "year": 2022,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Pure",
+   "year": 2019,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Dickinson",
+   "year": 2019,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "The End of the F***ing World",
+   "year": 2017,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "The Good Doctor",
+   "year": 2017,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Extraordinary Attorney Woo",
+   "year": 2022,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Band of Brothers",
+   "year": 2001,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Community",
+   "year": 2009,
+   "date": "2026-12-26"
   }
  ]
 }
