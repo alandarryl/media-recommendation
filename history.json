@@ -1134,6 +1134,51 @@
    "title": "Cinderella Phenomenon",
    "year": 2017,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Hotel Dusk: Room 215",
+   "year": 2007,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Hakuoki: Demon of the Fleeting Blossom",
+   "year": 2008,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Jusant",
+   "year": 2023,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Anatomy",
+   "year": 2016,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Okami",
+   "year": 2006,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Cozy Grove",
+   "year": 2021,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Super Mario 64",
+   "year": 1996,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "King's Field IV: The Ancient City",
+   "year": 2001,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Chulip",
+   "year": 2002,
+   "date": "2026-12-27"
   }
  ],
  "films": [
@@ -2406,6 +2451,46 @@
    "title": "Le Restaurant de l'amour retrouvé",
    "year": 2010,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Laura",
+   "year": 1944,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Un thé au Sahara",
+   "year": 1990,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "La Peau douce",
+   "year": 1964,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "L'Enfant noir",
+   "year": 1995,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Julie & Julia",
+   "year": 2009,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Chinatown",
+   "year": 1974,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Phase IV",
+   "year": 1974,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "La Montagne",
+   "year": 2022,
+   "date": "2026-12-27"
   }
  ],
  "manga": [
@@ -3883,6 +3968,41 @@
    "title": "Shima Shima",
    "year": 2008,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Honeymoon Salad",
+   "year": 2000,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Chihayafuru",
+   "year": 2007,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Dragon Head",
+   "year": 1994,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Lucifer and the Biscuit Hammer",
+   "year": 2005,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Minuscule",
+   "year": 2011,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Rurouni Kenshin",
+   "year": 1994,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Ultra Heaven",
+   "year": 2001,
+   "date": "2026-12-27"
   }
  ],
  "anime": [
@@ -5075,6 +5195,11 @@
    "title": "Paradise Kiss",
    "year": 2005,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Undefeated Bahamut Chronicle",
+   "year": 2016,
+   "date": "2026-12-27"
   }
  ],
  "livres": [
@@ -6452,6 +6577,41 @@
    "title": "L'art de l'essentiel",
    "year": 2010,
    "date": "2026-12-26"
+  },
+  {
+   "title": "La Dame de pique",
+   "year": 1834,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Une saison de tourments",
+   "year": 2021,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "L'Art de ne pas se sentir dépassé",
+   "year": 2017,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "La joueuse de go",
+   "year": 2001,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Le Café de la plage",
+   "year": 2018,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "L'Île aux pingouins",
+   "year": 1908,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Le Cabinet des curiosités",
+   "year": 2010,
+   "date": "2026-12-27"
   }
  ],
  "kdrama": [
@@ -7514,6 +7674,16 @@
    "title": "Crash Course in Romance",
    "year": 2023,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Discovery of Love",
+   "year": 2014,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Dr. Romantic 2",
+   "year": 2020,
+   "date": "2026-12-27"
   }
  ],
  "series": [
@@ -8811,6 +8981,11 @@
    "title": "Community",
    "year": 2009,
    "date": "2026-12-26"
+  },
+  {
+   "title": "Forbrydelsen",
+   "year": 2007,
+   "date": "2026-12-27"
   }
  ]
 }
