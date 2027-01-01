@@ -1269,6 +1269,11 @@
    "title": "Bientôt l'été",
    "year": 2012,
    "date": "2026-12-31"
+  },
+  {
+   "title": "Windosill",
+   "year": 2009,
+   "date": "2027-01-01"
   }
  ],
  "films": [
@@ -2666,6 +2671,36 @@
    "title": "The Wolf House",
    "year": 2018,
    "date": "2026-12-31"
+  },
+  {
+   "title": "La Dame de Shanghai",
+   "year": 1947,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Before Sunset",
+   "year": 2004,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "The Secret Life of Walter Mitty",
+   "year": 2013,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "The Machinist",
+   "year": 2004,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Coda",
+   "year": 2021,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "The Dark Knight",
+   "year": 2008,
+   "date": "2027-01-01"
   }
  ],
  "manga": [
@@ -4233,6 +4268,16 @@
    "title": "Gisèle Alain",
    "year": 2009,
    "date": "2026-12-31"
+  },
+  {
+   "title": "Mouryou no Hako",
+   "year": 2007,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "To Strip the Flesh",
+   "year": 2018,
+   "date": "2027-01-01"
   }
  ],
  "anime": [
@@ -5530,6 +5575,11 @@
    "title": "Belladonna of Sadness",
    "year": 1973,
    "date": "2026-12-31"
+  },
+  {
+   "title": "One Piece",
+   "year": 1999,
+   "date": "2027-01-01"
   }
  ],
  "livres": [
@@ -6997,6 +7047,36 @@
    "title": "La Mécanique du cœur",
    "year": 2007,
    "date": "2026-12-31"
+  },
+  {
+   "title": "Le Masque de Dimitrios",
+   "year": 1939,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "La Consolations de la philosophie",
+   "year": 524,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "L'Idiot",
+   "year": 1868,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Candide",
+   "year": 1759,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Les Carnets du Major Thompson",
+   "year": 1954,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Le Neveu de Rameau",
+   "year": 1761,
+   "date": "2027-01-01"
   }
  ],
  "kdrama": [
@@ -8174,6 +8254,11 @@
    "title": "Joseon X-Files",
    "year": 2010,
    "date": "2026-12-31"
+  },
+  {
+   "title": "Stranger (Secret Forest)",
+   "year": 2017,
+   "date": "2027-01-01"
   }
  ],
  "series": [
@@ -9551,6 +9636,11 @@
    "title": "Tales from the Loop",
    "year": 2020,
    "date": "2026-12-31"
+  },
+  {
+   "title": "Les Invisibles",
+   "year": 2021,
+   "date": "2027-01-01"
   }
  ]
 }
