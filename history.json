@@ -2701,6 +2701,16 @@
    "title": "The Dark Knight",
    "year": 2008,
    "date": "2027-01-01"
+  },
+  {
+   "title": "Cigarettes et Chocolat Chaud",
+   "year": 2016,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Le Château de sable",
+   "year": 2021,
+   "date": "2027-01-02"
   }
  ],
  "manga": [
@@ -4278,6 +4288,36 @@
    "title": "To Strip the Flesh",
    "year": 2018,
    "date": "2027-01-01"
+  },
+  {
+   "title": "Tsumitsuki",
+   "year": 2008,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Hoshi Furu Oukoku no Nina",
+   "year": 2019,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Ichi the Killer",
+   "year": 1998,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Totsukuni no Shoujo",
+   "year": 2015,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Hakumei to Mikochi",
+   "year": 2012,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "House of Five Leaves",
+   "year": 2005,
+   "date": "2027-01-02"
   }
  ],
  "anime": [
@@ -5580,6 +5620,26 @@
    "title": "One Piece",
    "year": 1999,
    "date": "2027-01-01"
+  },
+  {
+   "title": "Kurozuka",
+   "year": 2008,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "High Score Girl",
+   "year": 2018,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sayonara Zetsubou Sensei",
+   "year": 2007,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Aku no Hana (The Flowers of Evil)",
+   "year": 2013,
+   "date": "2027-01-02"
   }
  ],
  "livres": [
@@ -8259,6 +8319,11 @@
    "title": "Stranger (Secret Forest)",
    "year": 2017,
    "date": "2027-01-01"
+  },
+  {
+   "title": "I'm Not a Robot",
+   "year": 2017,
+   "date": "2027-01-02"
   }
  ],
  "series": [
@@ -9641,6 +9706,36 @@
    "title": "Les Invisibles",
    "year": 2021,
    "date": "2027-01-01"
+  },
+  {
+   "title": "Public Eye",
+   "year": 1965,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Fisk",
+   "year": 2021,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Lessons in Chemistry",
+   "year": 2023,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Heartland",
+   "year": 2007,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Taskmaster",
+   "year": 2015,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "The Adventures of Brisco County, Jr.",
+   "year": 1993,
+   "date": "2027-01-02"
   }
  ]
 }
